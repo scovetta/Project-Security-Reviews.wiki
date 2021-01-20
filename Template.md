@@ -1,9 +1,8 @@
 ### Metadata
 
 <!--
-{% for package_url in review.package_urls -%}
-package-url: {{ package_url }}
-{% endfor -%}
+package-url: {{ package_url }} (multiple lines allowed)
+
 scope: [implementation.full | implementation.partial | metadata]
 recommendation: [safe | unsafe | context-dependent]
 severity: [critical | important | moderate | low | defense-in-depth | informational | unknown]
